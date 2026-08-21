@@ -1,9 +1,9 @@
 ---
-title: Template for Knowledge Base Docs Websites
+title: Cars and Coffee
 ---
-## The index page
+## What is Cars and Coffee?
 
-This is the index page (`content/index.md`) of your knowledge base docs. It serves as the home page for your website.
+Cars and Coffee is an informal gathering where car enthusiasts meet to showcase their vehicles, admire everything from classic and exotic cars to custom builds, and connect with others who share a passion for automobiles. The events are usually free, held in the morning at a coffee shop or parking lot, and focus on community, conversation, and appreciation of cars rather than racing or competition.
 
 ## Editing pages
 

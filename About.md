@@ -1,0 +1,2 @@
+
+Hi, I'm Bailey, a Computing Applications major with an interest in technology and learning new skills. I enjoy exploring how technology can solve real-world problems and am always looking for opportunities to expand my knowledge. In my free time, I enjoy cars, spending time outdoors, and hanging out with friends and family.
